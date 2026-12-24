@@ -1,0 +1,11 @@
+{
+	"messages": [
+		{
+			"id": "welcome",
+			"date": "2026-12-24",
+			"kind": "news",
+			"title": "Thanks for playing this early",
+			"text": "News of each new build will come here, and now and then a poll on what to make next. Nothing about you is sent back. The game only reads this page as it starts."
+		}
+	]
+}
